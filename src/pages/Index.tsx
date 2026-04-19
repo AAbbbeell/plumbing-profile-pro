@@ -93,4 +93,4 @@ const Index = () => {
 };
 
 export default Index;
- 1c
+ 1ce
