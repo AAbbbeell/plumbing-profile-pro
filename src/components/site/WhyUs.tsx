@@ -1,10 +1,8 @@
-import { Award, Clock3, DollarSign, ThumbsUp } from "lucide-react";
-
 const items = [
-  { icon: Clock3, stat: "24/7", label: "Emergency response — day, night, weekends, holidays." },
-  { icon: Award, stat: "5.0★", label: "Perfect Google rating from Pomona homeowners." },
-  { icon: DollarSign, stat: "$0", label: "Upfront, honest pricing. No surprise add-ons, ever." },
-  { icon: ThumbsUp, stat: "100%", label: "Workmanship guarantee on every repair we make." },
+  { stat: "24/7", label: "Emergency response — day, night, weekends, holidays." },
+  { stat: "5.0★", label: "Perfect Google rating from Pomona homeowners." },
+  { stat: "$0", label: "Upfront, honest pricing. No surprise add-ons, ever." },
+  { stat: "100%", label: "Workmanship guarantee on every repair we make." },
 ];
 
 const WhyUs = () => {
@@ -22,12 +20,11 @@ const WhyUs = () => {
         </div>
 
         <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {items.map(({ icon: Icon, stat, label }) => (
+          {items.map(({ stat, label }) => (
             <div
               key={stat}
               className="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur hover:bg-white/10 transition-smooth"
             >
-              <Icon className="h-7 w-7 text-accent" />
               <div className="mt-4 font-display font-black text-5xl text-white">
                 {stat}
               </div>
